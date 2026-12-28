@@ -1,0 +1,6 @@
+{
+  "name": "Galson Auto & Body",
+  "description": "Precision automotive repair, expert collision restoration, PPG paint refinishing, and fleet maintenance in Cypress, Texas since 1993.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
